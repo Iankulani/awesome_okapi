@@ -1,6 +1,11 @@
 # awesome_okapi
 <div align="center">
 
+
+<img width="360" height="360" alt="ok" src="https://github.com/user-attachments/assets/89660196-2b14-4688-b078-6df955ac18cb" />
+
+
+
 [![GitHub stars](https://img.shields.io/github/stars/Iankulani/awesome_okapi?style=for-the-badge&logo=github)](https://github.com/Iankulani/awesome_okapi/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Iankulani/awesome_okapi?style=for-the-badge&logo=github)](https://github.com/Iankulani/awesome_okapi/network)
 [![GitHub watchers](https://img.shields.io/github/watchers/Iankulani/awesome_okapi?style=for-the-badge&logo=github)](https://github.com/Iankulani/awesome_okapi/watchers)
