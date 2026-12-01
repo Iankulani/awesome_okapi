@@ -49,5 +49,5 @@ python awesome_okapi.py
 ```bash
 ```
 
-# Star History
+# 🌠 Star History
 ![Star History](https://shieldcn.dev/chart/github/stars/Iankulani/awesome_okapi.svg?theme=violet)
